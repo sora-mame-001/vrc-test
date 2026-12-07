@@ -1,11 +1,119 @@
 {
   "gallery_title": "VRC test",
   "gallery_description": "VRChat Dynamic Gallery",
-  "last_updated": "2026-12-07 06:15:22",
+  "last_updated": "2026-12-08 03:41:10",
   "images": [
     {
-      "file_hash": "cb7ad760",
+      "file_hash": "6971cd5d",
+      "date": "2026-09-11",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "b5ac3461",
+      "date": "2026-09-11",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "6c715f67",
+      "date": "2026-10-28",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "9c56fa43",
+      "date": "2026-10-28",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "7f2e6781",
+      "date": "2026-10-19",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "6ffef8fe",
+      "date": "2026-10-13",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "2dc0c7bb",
+      "date": "2026-10-10",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "9d8a7769",
+      "date": "2026-10-10",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "6d664d9f",
+      "date": "2026-10-06",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "f67c98dc",
+      "date": "2026-10-01",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "bb0712df",
+      "date": "2026-10-01",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "89c8b85a",
       "date": "2026-11-21",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "cb7ad760",
+      "date": "2026-12-07",
       "title": "",
       "description": "",
       "category": "Selfie",
@@ -151,9 +259,9 @@
   "categories": [
     "Uncategorized",
     "Main Event",
-    "Selfie",
     "Landscape",
-    "Group Photo"
+    "Group Photo",
+    "Selfie"
   ],
   "base_url": "https://sora-mame-001.github.io/vrc-test"
 }
